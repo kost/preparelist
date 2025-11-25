@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "preparelist"
+version = "0.1.0"
+description = "Wordlist manipulation tools for non-ASCII characters"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "kost"},
+]
+keywords = ["wordlist", "password", "security", "unicode", "character-encoding"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/kost/preparelist"
+Repository = "https://github.com/kost/preparelist"
+Issues = "https://github.com/kost/preparelist/issues"
+
+[project.scripts]
+splitlist = "preparelist.splitlist:main"
+transformlist = "preparelist.transformlist:main"
+
+[tool.setuptools]
+packages = ["preparelist"]
+
+[tool.setuptools.package-data]
+preparelist = ["py.typed"]
